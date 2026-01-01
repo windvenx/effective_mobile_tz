@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    container_name: effective_mobile_backend
+    expose:
+      - "8080"
+    networks:
+      - em_net
+
+  nginx:
+    build: ./nginx
+    container_name: effective_mobile_nginx
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    networks:
+      - em_net
+
+networks:
+  em_net:
+    driver: bridge

@@ -1,6 +1,11 @@
-Простое веб-приложение с Node.js backend и Nginx reverse proxy в Docker.
+# Effective Mobile - Простое веб-приложение
 
-Структура проекта:
+Простое веб-приложение с Node.js backend и Nginx reverse proxy, упакованное в Docker.  
+Проект демонстрирует базовую настройку backend-сервиса и обратного прокси через Nginx.
+
+---
+
+## Структура проекта
 
 effective_mobile_tz/
 ├── backend/
@@ -12,35 +17,43 @@ effective_mobile_tz/
 ├── docker-compose.yml
 └── README.md
 
-- **backend/** - node.js сервер, отвечает на `/` текстом `"Hello from Effective Mobile!"`
-- **nginx/** – nginx reverse proxy, проксирует запросы к backend
-- **docker-compose.yml** – поднимает два сервиса и настраивает сеть
+markdown
+Копировать код
 
+- **backend/** — Node.js сервер, отвечает на `/` текстом `"Hello from Effective Mobile!"`  
+- **nginx/** — Nginx reverse proxy, проксирует запросы к backend  
+- **docker-compose.yml** — поднимает два сервиса и настраивает сеть  
 
-## Как запустить проект
+---
+
+## Запуск проекта
 
 1. Клонируйте репозиторий:
 
-git clone url_репозитория
+```bash
+git clone <url_репозитория>
 cd effective_mobile_tz
-
 Соберите и запустите контейнеры:
 
+bash
+Копировать код
 docker compose build
 docker compose up -d
+Проверьте работоспособность:
 
-для проверки работоспособности, выполните:
-
+bash
+Копировать код
 curl http://localhost:8080
-
-
 Ожидаемый результат:
 
+csharp
+Копировать код
 Hello from Effective Mobile!
+Технологии
+Docker
 
+Docker Compose
 
-Использованные технологии:
-- Docker
-- Docker Compose
-- Node.js
-- Nginx
+Node.js
+
+Nginx
